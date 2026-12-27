@@ -1,0 +1,14 @@
+numpy==2.2.6
+scipy==1.16.2
+scikit-learn==1.6.1
+matplotlib==3.10.7
+editdistance==0.8.1
+# decoding from audio only:
+torch==2.12.1
+transformers==5.12.1
+funasr==1.4.21
+modelscope==1.40.2
+soundfile==0.14.0
+librosa==0.11.0
+kaldi-native-fbank==1.22.5
+opencc-python-reimplemented==0.1.7

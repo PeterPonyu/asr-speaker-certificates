@@ -1,0 +1,11 @@
+decoded/
+manifests/
+results/cache/
+results/logs/
+data/corpora/
+data/models/
+__pycache__/
+*.pyc
+remote/box_run/
+article/
+data/per_utterance_scores*.csv.gz

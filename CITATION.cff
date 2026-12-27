@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Speaker-level error-rate certificates for ASR accept/defer triage"
+version: 1.0.2
+license: MIT
+authors:
+  - family-names: Fu
+    given-names: Zeyu
+    orcid: "https://orcid.org/0009-0001-8329-0108"
+doi: "10.5281/zenodo.23968095"
+repository-code: "https://github.com/PeterPonyu/asr-speaker-certificates"
+date-released: "2026-12-27"
+type: software
